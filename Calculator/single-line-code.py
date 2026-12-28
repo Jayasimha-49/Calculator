@@ -1,3 +1,5 @@
+# Simple calculator using single line of code
+
 while True : print(eval(input(">>>")))
   
 '''Disclaimer: The eval() function may execute unsafe code, so this program should only be used with trusted input.
