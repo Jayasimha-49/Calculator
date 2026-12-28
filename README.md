@@ -1,2 +1,2 @@
 # Calculator
-Create simple calculator using single line of python code
+Create simple calculator using python code
